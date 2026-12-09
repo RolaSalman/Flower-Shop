@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flower - Contact Us</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff8fb;
+            margin: 0;
+        }
+
+        .navbar {
+            background-color: #fff !important;
+        }
+
+        .navbar-brand {
+            color: #df5392 !important;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #555 !important;
+        }
+
+        .nav-link.active {
+            color: #df5392 !important;
+            font-weight: bold;
+        }
+
+        .contact-title {
+            background-color: #df5392;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin: 25px 0;
+        }
+
+        .contact-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 30px 5%;
+        }
+
+        .contact-image {
+            width: 45%;
+        }
+
+        .contact-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .contact-form {
+            width: 50%;
+            padding: 35px;
+            background-color: white;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .btn-primary {
+            background-color: #df5392;
+            border-color: #df5392;
+        }
+
+        .btn-primary:hover {
+            background-color: #c83d7d;
+            border-color: #c83d7d;
+        }
+
+        footer {
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #df5392;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-image,
+            .contact-form {
+                width: 100%;
+            }
+
+            .contact-image img {
+                height: 350px;
+            }
+
+            .contact-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">Flower</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Products.html">Product</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="Complaints.html">
+                        Complaints
+                    </a>
+                </li>
+
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2"
+                    type="search"
+                    placeholder="Search"
+                    aria-label="Search">
+
+                <button class="btn btn-outline-success" type="submit">
+                    Search
+                </button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+<hr>
+
+<!-- Contact Title -->
+<div class="contact-title">
+    <h1>Contact Us</h1>
+</div>
+
+<!-- Contact Section -->
+<div class="contact-container">
+
+    <!-- Image -->
+    <div class="contact-image">
+        <img
+            src="https://i.pinimg.com/736x/ca/65/30/ca65302facb78c550328974f940c2a1c.jpg"
+            alt="Beautiful flowers">
+    </div>
+
+    <!-- Contact Form -->
+    <section class="contact-form">
+
+        <form action="#" method="post">
+
+            <div class="row g-3 mb-3">
+
+                <div class="col-md-6">
+                    <input type="text"
+                        class="form-control"
+                        placeholder="First name"
+                        aria-label="First name"
+                        required>
+                </div>
+
+                <div class="col-md-6">
+                    <input type="text"
+                        class="form-control"
+                        placeholder="Last name"
+                        aria-label="Last name"
+                        required>
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+
+                <input type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label for="phone" class="form-label">Number</label>
+
+                <input type="tel"
+                    class="form-control"
+                    id="phone"
+                    placeholder="Enter your phone number">
+            </div>
+
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+
+                <textarea class="form-control"
+                    id="message"
+                    rows="6"
+                    placeholder="Write your message here..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="bd-footer py-5 mt-5 bg-light">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <h4 style="color:#df5392;">Flower</h4>
+
+                <p class="text-muted">
+                    Beautiful flowers for every special moment.
+                </p>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <h5>Links</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="Products.html">Products</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="Complaints.html">Contact Us</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <h5>Services</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2">Flower Bouquets</li>
+                    <li class="mb-2">Special Gifts</li>
+                    <li class="mb-2">Flower Delivery</li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <h5>Contact</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2">Email: info@flower.com</li>
+                    <li class="mb-2">Phone: 0500000000</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center text-muted mb-0">
+            © 2026 Flower. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

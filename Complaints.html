@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flower - Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff8fb;
+        }
+
+        .navbar {
+            background-color: white !important;
+        }
+
+        .navbar-brand {
+            color: #df5392 !important;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #555 !important;
+        }
+
+        .nav-link.active {
+            color: #df5392 !important;
+            font-weight: bold;
+        }
+
+        .welcome {
+            text-align: center;
+            background-color: #df5392;
+            color: white;
+            padding: 25px;
+            margin: 25px 0;
+        }
+
+        .main-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 30px 5%;
+        }
+
+        .flower-image {
+            width: 50%;
+        }
+
+        .flower-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .message-section {
+            width: 45%;
+            padding: 35px;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .btn-primary {
+            background-color: #df5392;
+            border-color: #df5392;
+        }
+
+        .btn-primary:hover {
+            background-color: #c83d7d;
+            border-color: #c83d7d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            background-color: #f8f9fa;
+        }
+
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+
+            .flower-image,
+            .message-section {
+                width: 100%;
+            }
+
+            .flower-image img {
+                height: 350px;
+            }
+
+            .message-section {
+                padding: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">Flower</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Products.html">Product</a>
+                </li>
+
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2"
+                    type="search"
+                    placeholder="Search">
+
+                <button class="btn btn-outline-success" type="submit">
+                    Search
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<hr>
+
+<!-- Welcome Section -->
+
+<div class="welcome">
+
+    <h1>Welcome to Flower</h1>
+
+    <p>Flowers make every moment more beautiful!</p>
+
+</div>
+
+<!-- Main Section -->
+
+<div class="main-container">
+
+    <!-- Flower Image -->
+
+    <div class="flower-image">
+
+        <img
+            src="https://i.pinimg.com/736x/4c/42/6f/4c426f7224c116d5dee68bdff9cbfb5d.jpg"
+            alt="Beautiful flower bouquet">
+
+    </div>
+
+    <!-- Message Section -->
+
+    <section class="message-section">
+
+        <h2 style="color:#df5392;">Welcome!</h2>
+
+        <p>
+            Welcome to our Flower website.
+            Discover beautiful flowers and special bouquets
+            for every occasion.
+        </p>
+
+        <form action="#" method="post">
+
+            <div class="mb-3">
+
+                <label for="name" class="form-label">
+                    Your Name
+                </label>
+
+                <input type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Enter your name"
+                    required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="message" class="form-label">
+                    Your Message
+                </label>
+
+                <textarea class="form-control"
+                    id="message"
+                    rows="8"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+            </div>
+
+            <input type="submit"
+                value="Submit"
+                class="btn btn-primary w-100">
+
+        </form>
+
+    </section>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+    <h5 style="color:#df5392;">Flower</h5>
+
+    <p>Beautiful flowers for beautiful moments.</p>
+
+    <p class="text-muted mb-0">
+        © 2026 Flower. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
